@@ -78,12 +78,12 @@ class _SplashScreenState extends State<SplashScreen> {
     if (savedPhone != null && savedPhone.isNotEmpty) {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (_) => const HomeScreen()),
+        MaterialPageRoute(builder: (_) =>  HomeScreen()),
       );
     } else {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(builder: (_) => const AuthScreen()),
+        MaterialPageRoute(builder: (_) =>  AuthScreen()),
       );
     }
   }
@@ -103,7 +103,7 @@ class _SplashScreenState extends State<SplashScreen> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Assets.images.logo.image(height: 41, width: 117),
-            const SizedBox(height: 7),
+             SizedBox(height: 7),
             Assets.images.logo2.image(height: 39, width: 114),
           ],
         ),
